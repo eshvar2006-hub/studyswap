@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudySwap</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#sessions-heading">Skip to sessions</a>
+  <header>
+    <h1>StudySwap</h1>
+    <p>Book a spot in a local peer study session. <small>Demo only: fictional aliases, no payments or login.</small></p>
+  </header>
+
+  <main>
+    <section aria-labelledby="alias-heading" class="card">
+      <h2 id="alias-heading">Who are you?</h2>
+      <form id="alias-form" novalidate>
+        <label for="alias">Alias (fictional, up to 24 characters)</label>
+        <div class="row">
+          <input id="alias" name="alias" type="text" maxlength="24" autocomplete="off" placeholder="e.g. Mango Owl" aria-describedby="alias-hint">
+          <button type="submit" class="secondary">Show my bookings</button>
+        </div>
+        <p id="alias-hint" class="hint">Letters, numbers, spaces, . _ - only. Don't use your real name.</p>
+      </form>
+    </section>
+
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+
+    <section aria-labelledby="sessions-heading">
+      <h2 id="sessions-heading" tabindex="-1">Sessions</h2>
+      <div id="sessions" aria-busy="true"></div>
+    </section>
+
+    <section aria-labelledby="bookings-heading">
+      <h2 id="bookings-heading">My bookings</h2>
+      <div id="bookings"><p class="empty">Enter your alias above to see your bookings.</p></div>
+    </section>
+  </main>
+
+  <footer><small>Times are project days in local time (simulated; no calendar integration).</small></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

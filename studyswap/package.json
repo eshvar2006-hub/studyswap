@@ -1,0 +1,13 @@
+{
+  "name": "studyswap",
+  "version": "1.0.0",
+  "description": "StudySwap - local peer-session booking app (fictional aliases, no payments/login/hosting)",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "reset": "node --disable-warning=ExperimentalWarning scripts/reset.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\""
+  }
+}
